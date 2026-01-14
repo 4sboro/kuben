@@ -1,0 +1,11 @@
+
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: my-configmap
+data:
+  mydata: hello_world
+  port_number: "8000"
+  env: dev
+  hostname: cm.utrains.org
+  Team: Devops
